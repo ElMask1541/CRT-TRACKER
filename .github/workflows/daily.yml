@@ -1,0 +1,48 @@
+name: CRT paper tracker
+
+on:
+  schedule:
+    - cron: "17 3 * * 2-6"
+  workflow_dispatch:
+    inputs:
+      test_message:
+        description: "Only send a Telegram test message"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crt-tracker
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Run tracker
+        env:
+          OANDA_TOKEN: ${{ secrets.OANDA_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          mkdir -p state
+          if [ "${{ inputs.test_message }}" = "true" ]; then
+            python crt_tracker.py --test-message
+          else
+            python crt_tracker.py
+          fi
+      - name: Save trade log
+        run: |
+          git config user.name "crt-tracker"
+          git config user.email "crt-tracker@users.noreply.github.com"
+          git add -A state
+          git diff --cached --quiet || git commit -m "Trade log update"
+          git push
