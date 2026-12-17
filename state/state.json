@@ -1,5 +1,5 @@
 {
- "last_processed": "2026-12-15",
+ "last_processed": "2026-12-16",
  "trades": [],
  "started": "2026-12-16 04:00:00+00:00",
  "history": [
@@ -58,6 +58,34 @@
    "status": "no_setup",
    "side": "",
    "reason": "2pm candle closed outside the 10am range"
+  },
+  {
+   "session": "2026-12-16",
+   "pair": "USDJPY",
+   "status": "no_setup",
+   "side": "",
+   "reason": "swept both sides"
+  },
+  {
+   "session": "2026-12-16",
+   "pair": "USDCHF",
+   "status": "no_setup",
+   "side": "",
+   "reason": "swept both sides"
+  },
+  {
+   "session": "2026-12-16",
+   "pair": "NZDUSD",
+   "status": "no_setup",
+   "side": "",
+   "reason": "2pm candle closed outside the 10am range"
+  },
+  {
+   "session": "2026-12-16",
+   "pair": "USDCAD",
+   "status": "no_setup",
+   "side": "",
+   "reason": "swept both sides"
   }
  ]
 }
