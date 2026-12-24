@@ -1,5 +1,5 @@
 {
- "last_processed": "2026-12-22",
+ "last_processed": "2026-12-23",
  "trades": [],
  "started": "2026-12-16 04:00:00+00:00",
  "history": [
@@ -198,6 +198,34 @@
    "status": "no_setup",
    "side": "BUY",
    "reason": "buy sweep too shallow (0.10x ATR, need 0.37)"
+  },
+  {
+   "session": "2026-12-23",
+   "pair": "USDJPY",
+   "status": "no_setup",
+   "side": "",
+   "reason": "swept both sides"
+  },
+  {
+   "session": "2026-12-23",
+   "pair": "USDCHF",
+   "status": "no_setup",
+   "side": "SELL",
+   "reason": "sell sweep too shallow (0.16x ATR, need 0.37)"
+  },
+  {
+   "session": "2026-12-23",
+   "pair": "NZDUSD",
+   "status": "no_setup",
+   "side": "BUY",
+   "reason": "buy sweep too shallow (0.37x ATR, need 0.37)"
+  },
+  {
+   "session": "2026-12-23",
+   "pair": "USDCAD",
+   "status": "no_setup",
+   "side": "",
+   "reason": "swept both sides"
   }
  ]
 }
