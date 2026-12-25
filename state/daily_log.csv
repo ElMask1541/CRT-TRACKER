@@ -31,3 +31,7 @@ session,pair,status,side,reason
 2026-12-23,USDCHF,no_setup,SELL,"sell sweep too shallow (0.16x ATR, need 0.37)"
 2026-12-23,NZDUSD,no_setup,BUY,"buy sweep too shallow (0.37x ATR, need 0.37)"
 2026-12-23,USDCAD,no_setup,,swept both sides
+2026-12-24,USDJPY,no_setup,,swept both sides
+2026-12-24,USDCHF,no_setup,,2pm candle closed outside the 10am range
+2026-12-24,NZDUSD,no_setup,,2pm candle closed outside the 10am range
+2026-12-24,USDCAD,filled,BUY,

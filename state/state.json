@@ -1,6 +1,25 @@
 {
- "last_processed": "2026-12-23",
- "trades": [],
+ "last_processed": "2026-12-24",
+ "trades": [
+  {
+   "pair": "USDCAD",
+   "session": "2026-12-24",
+   "side": "BUY",
+   "dir": 1,
+   "entry_time": "2026-12-24 14:38:00",
+   "entry": 1.43418,
+   "stop": 1.43077,
+   "target": 1.4409999999999998,
+   "risk": 0.003409999999999913,
+   "cost": 0.00015000000000000001,
+   "status": "open",
+   "checked_to": "2026-12-24 16:59:00",
+   "exit_time": "",
+   "exit": null,
+   "R": null,
+   "result": ""
+  }
+ ],
  "started": "2026-12-16 04:00:00+00:00",
  "history": [
   {
@@ -226,6 +245,34 @@
    "status": "no_setup",
    "side": "",
    "reason": "swept both sides"
+  },
+  {
+   "session": "2026-12-24",
+   "pair": "USDJPY",
+   "status": "no_setup",
+   "side": "",
+   "reason": "swept both sides"
+  },
+  {
+   "session": "2026-12-24",
+   "pair": "USDCHF",
+   "status": "no_setup",
+   "side": "",
+   "reason": "2pm candle closed outside the 10am range"
+  },
+  {
+   "session": "2026-12-24",
+   "pair": "NZDUSD",
+   "status": "no_setup",
+   "side": "",
+   "reason": "2pm candle closed outside the 10am range"
+  },
+  {
+   "session": "2026-12-24",
+   "pair": "USDCAD",
+   "status": "filled",
+   "side": "BUY",
+   "reason": ""
   }
  ]
 }
