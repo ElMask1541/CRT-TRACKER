@@ -1,5 +1,5 @@
 {
- "last_processed": "2026-12-24",
+ "last_processed": "2026-12-25",
  "trades": [
   {
    "pair": "USDCAD",
@@ -273,6 +273,34 @@
    "status": "filled",
    "side": "BUY",
    "reason": ""
+  },
+  {
+   "session": "2026-12-25",
+   "pair": "USDJPY",
+   "status": "no_data",
+   "side": "",
+   "reason": "market closed or data missing"
+  },
+  {
+   "session": "2026-12-25",
+   "pair": "USDCHF",
+   "status": "no_data",
+   "side": "",
+   "reason": "market closed or data missing"
+  },
+  {
+   "session": "2026-12-25",
+   "pair": "NZDUSD",
+   "status": "no_data",
+   "side": "",
+   "reason": "market closed or data missing"
+  },
+  {
+   "session": "2026-12-25",
+   "pair": "USDCAD",
+   "status": "skipped",
+   "side": "",
+   "reason": "previous trade still open"
   }
  ]
 }

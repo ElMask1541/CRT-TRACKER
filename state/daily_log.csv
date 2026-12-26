@@ -35,3 +35,7 @@ session,pair,status,side,reason
 2026-12-24,USDCHF,no_setup,,2pm candle closed outside the 10am range
 2026-12-24,NZDUSD,no_setup,,2pm candle closed outside the 10am range
 2026-12-24,USDCAD,filled,BUY,
+2026-12-25,USDJPY,no_data,,market closed or data missing
+2026-12-25,USDCHF,no_data,,market closed or data missing
+2026-12-25,NZDUSD,no_data,,market closed or data missing
+2026-12-25,USDCAD,skipped,,previous trade still open
