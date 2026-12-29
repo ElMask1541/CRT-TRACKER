@@ -1,5 +1,5 @@
 {
- "last_processed": "2026-12-25",
+ "last_processed": "2026-12-28",
  "trades": [
   {
    "pair": "USDCAD",
@@ -13,7 +13,7 @@
    "risk": 0.003409999999999913,
    "cost": 0.00015000000000000001,
    "status": "open",
-   "checked_to": "2026-12-24 16:59:00",
+   "checked_to": "2026-12-29 00:04:00",
    "exit_time": "",
    "exit": null,
    "R": null,
@@ -297,6 +297,34 @@
   },
   {
    "session": "2026-12-25",
+   "pair": "USDCAD",
+   "status": "skipped",
+   "side": "",
+   "reason": "previous trade still open"
+  },
+  {
+   "session": "2026-12-28",
+   "pair": "USDJPY",
+   "status": "no_setup",
+   "side": "",
+   "reason": "no sweep of the 10am candle"
+  },
+  {
+   "session": "2026-12-28",
+   "pair": "USDCHF",
+   "status": "no_setup",
+   "side": "",
+   "reason": "no sweep of the 10am candle"
+  },
+  {
+   "session": "2026-12-28",
+   "pair": "NZDUSD",
+   "status": "no_setup",
+   "side": "",
+   "reason": "no sweep of the 10am candle"
+  },
+  {
+   "session": "2026-12-28",
    "pair": "USDCAD",
    "status": "skipped",
    "side": "",

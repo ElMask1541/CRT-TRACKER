@@ -39,3 +39,7 @@ session,pair,status,side,reason
 2026-12-25,USDCHF,no_data,,market closed or data missing
 2026-12-25,NZDUSD,no_data,,market closed or data missing
 2026-12-25,USDCAD,skipped,,previous trade still open
+2026-12-28,USDJPY,no_setup,,no sweep of the 10am candle
+2026-12-28,USDCHF,no_setup,,no sweep of the 10am candle
+2026-12-28,NZDUSD,no_setup,,no sweep of the 10am candle
+2026-12-28,USDCAD,skipped,,previous trade still open
