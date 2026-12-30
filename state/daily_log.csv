@@ -43,3 +43,7 @@ session,pair,status,side,reason
 2026-12-28,USDCHF,no_setup,,no sweep of the 10am candle
 2026-12-28,NZDUSD,no_setup,,no sweep of the 10am candle
 2026-12-28,USDCAD,skipped,,previous trade still open
+2026-12-29,USDJPY,no_setup,BUY,"buy sweep too shallow (0.29x ATR, need 0.37)"
+2026-12-29,USDCHF,no_setup,,2pm candle closed outside the 10am range
+2026-12-29,NZDUSD,no_setup,,2pm candle closed outside the 10am range
+2026-12-29,USDCAD,skipped,,previous trade still open

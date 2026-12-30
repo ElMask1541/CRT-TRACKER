@@ -1,5 +1,5 @@
 {
- "last_processed": "2026-12-28",
+ "last_processed": "2026-12-29",
  "trades": [
   {
    "pair": "USDCAD",
@@ -12,12 +12,12 @@
    "target": 1.4409999999999998,
    "risk": 0.003409999999999913,
    "cost": 0.00015000000000000001,
-   "status": "open",
-   "checked_to": "2026-12-29 00:04:00",
-   "exit_time": "",
-   "exit": null,
-   "R": null,
-   "result": ""
+   "status": "closed",
+   "checked_to": "2026-12-29 14:25:00",
+   "exit_time": "2026-12-29 14:25:00",
+   "exit": 1.4409999999999998,
+   "R": 1.956,
+   "result": "target"
   }
  ],
  "started": "2026-12-16 04:00:00+00:00",
@@ -325,6 +325,34 @@
   },
   {
    "session": "2026-12-28",
+   "pair": "USDCAD",
+   "status": "skipped",
+   "side": "",
+   "reason": "previous trade still open"
+  },
+  {
+   "session": "2026-12-29",
+   "pair": "USDJPY",
+   "status": "no_setup",
+   "side": "BUY",
+   "reason": "buy sweep too shallow (0.29x ATR, need 0.37)"
+  },
+  {
+   "session": "2026-12-29",
+   "pair": "USDCHF",
+   "status": "no_setup",
+   "side": "",
+   "reason": "2pm candle closed outside the 10am range"
+  },
+  {
+   "session": "2026-12-29",
+   "pair": "NZDUSD",
+   "status": "no_setup",
+   "side": "",
+   "reason": "2pm candle closed outside the 10am range"
+  },
+  {
+   "session": "2026-12-29",
    "pair": "USDCAD",
    "status": "skipped",
    "side": "",
