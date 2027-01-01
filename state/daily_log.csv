@@ -51,3 +51,7 @@ session,pair,status,side,reason
 2026-12-30,USDCHF,filled,BUY,
 2026-12-30,NZDUSD,no_setup,,swept both sides
 2026-12-30,USDCAD,no_setup,BUY,"buy sweep, but no 15m break of structure"
+2026-12-31,USDJPY,no_setup,,2pm candle closed outside the 10am range
+2026-12-31,USDCHF,no_setup,,2pm candle closed outside the 10am range
+2026-12-31,NZDUSD,no_setup,,swept both sides
+2026-12-31,USDCAD,no_setup,SELL,"sell break of structure, but no 15m FVG"

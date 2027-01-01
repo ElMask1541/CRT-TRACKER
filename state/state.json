@@ -1,5 +1,5 @@
 {
- "last_processed": "2026-12-30",
+ "last_processed": "2026-12-31",
  "trades": [
   {
    "pair": "USDCAD",
@@ -30,12 +30,12 @@
    "target": 0.8725499999999998,
    "risk": 0.0021399999999999197,
    "cost": 0.00015000000000000001,
-   "status": "open",
-   "checked_to": "2026-12-30 22:57:00",
-   "exit_time": "",
-   "exit": null,
-   "R": null,
-   "result": ""
+   "status": "closed",
+   "checked_to": "2026-12-31 03:03:00",
+   "exit_time": "2026-12-31 03:03:00",
+   "exit": 0.8725499999999998,
+   "R": 1.93,
+   "result": "target"
   }
  ],
  "started": "2026-12-16 04:00:00+00:00",
@@ -403,6 +403,34 @@
    "status": "no_setup",
    "side": "BUY",
    "reason": "buy sweep, but no 15m break of structure"
+  },
+  {
+   "session": "2026-12-31",
+   "pair": "USDJPY",
+   "status": "no_setup",
+   "side": "",
+   "reason": "2pm candle closed outside the 10am range"
+  },
+  {
+   "session": "2026-12-31",
+   "pair": "USDCHF",
+   "status": "no_setup",
+   "side": "",
+   "reason": "2pm candle closed outside the 10am range"
+  },
+  {
+   "session": "2026-12-31",
+   "pair": "NZDUSD",
+   "status": "no_setup",
+   "side": "",
+   "reason": "swept both sides"
+  },
+  {
+   "session": "2026-12-31",
+   "pair": "USDCAD",
+   "status": "no_setup",
+   "side": "SELL",
+   "reason": "sell break of structure, but no 15m FVG"
   }
  ]
 }
